@@ -1,1 +1,0 @@
-# Self-Registration-Console-2025
